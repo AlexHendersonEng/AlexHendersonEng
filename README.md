@@ -1,6 +1,6 @@
 # Alex Henderson
 
-**Aerospace Software Engineer** · *Engineering ideas into flight.*
+**Senior Computational Engineer** · *Engineering ideas into flight.*
 
 🌐 [alexhendersoneng.github.io](https://alexhendersoneng.github.io/)
 
